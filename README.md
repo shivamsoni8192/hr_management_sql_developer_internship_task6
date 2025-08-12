@@ -126,4 +126,4 @@ Task: 6 (Subqueries & Nested Queries)
 
 Database: hr_management
 
-File: hr_management_sql_developer_internship_task6.sql
+File:[ hr_management_sql_developer_internship_task6.sql](https://github.com/shivamsoni8192/hr_management_sql_developer_internship_task6)
